@@ -1,0 +1,25 @@
+# Logs
+logs/
+*.log
+nginx/logs/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Temp files
+*.tmp
+*.temp
